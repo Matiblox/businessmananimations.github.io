@@ -1,0 +1,20 @@
+BUSINESSMAN ANIMATIONS - SITIO WEB INICIAL
+
+CÓMO ABRIR
+1. Extrae el archivo ZIP.
+2. Abre la carpeta businessman-animations-website.
+3. Haz doble clic en index.html.
+4. Se abrirá en tu navegador.
+
+ARCHIVOS
+- index.html: estructura y contenido.
+- styles.css: diseño y adaptación a móviles.
+- script.js: selector español/inglés y menú móvil.
+- assets/: carpeta para imágenes y recursos futuros.
+
+NOTAS
+- Esta es una primera versión estática que funciona localmente.
+- No necesita instalar programas ni ejecutar un servidor para verla.
+- Google Fonts se usa como mejora visual; si no hay Internet, se usarán fuentes alternativas.
+- Los botones de contacto son provisionales porque todavía no se ha definido un correo oficial.
+- El dominio businessmananimations.com todavía debe comprobarse y registrarse con ayuda de un adulto responsable.
