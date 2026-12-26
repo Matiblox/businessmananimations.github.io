@@ -1,138 +1,30 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Businessman Animations: creatividad, animación y herramientas para contar historias.">
-  <meta name="theme-color" content="#172554">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090711">
+  <meta name="description" content="Businessman Animations: un estudio creativo independiente donde las ideas se convierten en animación.">
+  <meta property="og:title" content="Businessman Animations | Create. Animate. Inspire.">
+  <meta property="og:description" content="Historias, herramientas y mundos animados.">
   <title>Businessman Animations | Create. Animate. Inspire.</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><script defer src="script.js"></script>
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#inicio" aria-label="Businessman Animations, inicio">
-      <span class="brand-mark">B<span>A</span></span>
-      <span class="brand-name">BUSINESSMAN <small>ANIMATIONS</small></span>
-    </a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
-    <nav class="main-nav" id="mainNav">
-      <a href="#inicio" data-i18n="navHome">Inicio</a>
-      <a href="#studio" data-i18n="navStudio">MM Studio</a>
-      <a href="#prusiaglad" data-i18n="navPrusiaglad">Prusiaglad</a>
-      <a href="#nosotros" data-i18n="navAbout">Nosotros</a>
-      <a href="#contacto" data-i18n="navContact">Contacto</a>
-    </nav>
-    <button class="language-toggle" id="languageToggle" type="button" aria-label="Switch language">EN</button>
-  </header>
-
-  <main>
-    <section class="hero" id="inicio">
-      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
-      <div class="hero-content">
-        <p class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="heroEyebrow">ESTUDIO CREATIVO INDEPENDIENTE</span></p>
-        <h1><span data-i18n="heroLine1">Create.</span><br><span class="gradient-text" data-i18n="heroLine2">Animate. Inspire.</span></h1>
-        <p class="hero-copy" data-i18n="heroCopy">Convertimos ideas en historias, personajes y experiencias animadas.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#studio" data-i18n="heroPrimary">Descubrir MM Studio <span>↗</span></a>
-          <a class="button button-ghost" href="#prusiaglad" data-i18n="heroSecondary">Explorar Prusiaglad</a>
-        </div>
-        <div class="hero-note"><span class="note-line"></span><span data-i18n="heroNote">Ideas grandes. Historias extraordinarias.</span></div>
-      </div>
-      <div class="hero-art" aria-label="Ilustración abstracta de un estudio creativo">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-        <div class="art-card card-back"><span class="card-symbol">✳</span><span>STORY<br>MAKING</span></div>
-        <div class="art-card card-front">
-          <div class="window-dots"><i></i><i></i><i></i></div>
-          <div class="art-screen">
-            <div class="screen-sun"></div>
-            <div class="screen-hill hill-one"></div><div class="screen-hill hill-two"></div>
-            <div class="stick-figure"><i class="head"></i><i class="body"></i><i class="arm arm-left"></i><i class="arm arm-right"></i><i class="leg leg-left"></i><i class="leg leg-right"></i></div>
-          </div>
-          <div class="timeline-art"><span></span><span></span><span></span><span></span><span></span></div>
-          <div class="art-caption"><b>MM</b><span>CREATIVE WORKSPACE</span></div>
-        </div>
-        <div class="floating-chip chip-top">✦ <span>IMAGINATION</span></div>
-        <div class="floating-chip chip-bottom"><span class="pulse"></span> <span>MADE TO CREATE</span></div>
-      </div>
-      <a class="scroll-cue" href="#universo"><span></span><span data-i18n="scroll">DESLIZA PARA EXPLORAR</span></a>
-    </section>
-
-    <section class="intro section" id="universo">
-      <div class="section-kicker" data-i18n="introKicker">UN UNIVERSO DE IDEAS</div>
-      <div class="intro-grid">
-        <h2 data-i18n="introTitle">La creatividad no tiene<br><em>límites.</em></h2>
-        <p data-i18n="introCopy">En Businessman Animations desarrollamos proyectos que combinan imaginación, tecnología y narración. Creamos herramientas para animar y mundos para descubrir.</p>
-      </div>
-    </section>
-
-    <section class="products section" id="studio">
-      <div class="section-heading">
-        <div><div class="section-kicker" data-i18n="productsKicker">NUESTRO TRABAJO</div><h2 data-i18n="productsTitle">Dos formas de crear.</h2></div>
-        <p data-i18n="productsCopy">Software creativo y un universo animado, unidos por la misma imaginación.</p>
-      </div>
-      <article class="product-card studio-card">
-        <div class="product-visual studio-visual">
-          <div class="visual-grid"></div>
-          <div class="software-window">
-            <div class="software-top"><span>MM STUDIO</span><div><i></i><i></i><i></i></div></div>
-            <div class="software-body"><div class="software-side"><b></b><b></b><b></b><b></b></div><div class="software-canvas"><div class="canvas-circle"></div><div class="canvas-character"><i></i><b></b><span></span></div></div></div>
-            <div class="software-timeline"><i></i><i></i><i></i><i></i><i></i></div>
-          </div>
-          <span class="visual-label">CREATE / FRAME / PLAY</span>
-        </div>
-        <div class="product-info">
-          <div class="product-number">01 / CREATIVE SOFTWARE</div>
-          <h3>MM Studio</h3>
-          <p data-i18n="studioCopy">Tu espacio creativo para construir personajes, dirigir escenas y dar vida a tus propias animaciones.</p>
-          <div class="tag-list"><span data-i18n="tagAnimation">Animación</span><span data-i18n="tagCharacters">Personajes</span><span data-i18n="tagDirection">Dirección</span></div>
-          <a class="text-link" href="#contacto"><span data-i18n="learnMore">Conocer más</span> <b>↗</b></a>
-        </div>
-      </article>
-
-      <article class="product-card prusiaglad-card" id="prusiaglad">
-        <div class="product-visual prusiaglad-visual">
-          <div class="world-sun"></div><div class="world-cloud cloud-a"></div><div class="world-cloud cloud-b"></div>
-          <div class="world-hill hill-a"></div><div class="world-hill hill-b"></div>
-          <div class="world-title">PRUSIAGLAD<span>THE ANIMATED WORLD</span></div>
-          <div class="world-stick stick-a"><i></i><b></b><span></span></div><div class="world-stick stick-b"><i></i><b></b><span></span></div>
-          <div class="world-ground"></div>
-        </div>
-        <div class="product-info">
-          <div class="product-number">02 / ANIMATED UNIVERSE</div>
-          <h3>Prusiaglad</h3>
-          <p data-i18n="prusiagladCopy">Un mundo de personajes, situaciones inesperadas y comedia animada. Aquí, hasta las ideas más absurdas pueden cambiarlo todo.</p>
-          <div class="tag-list"><span data-i18n="tagStories">Historias</span><span data-i18n="tagComedy">Comedia</span><span data-i18n="tagAnimation">Animación</span></div>
-          <a class="text-link" href="#contacto"><span data-i18n="discover">Descubrir el universo</span> <b>↗</b></a>
-        </div>
-      </article>
-    </section>
-
-    <section class="manifesto section" id="nosotros">
-      <div class="manifesto-mark">“</div>
-      <div class="section-kicker" data-i18n="manifestoKicker">NUESTRA FILOSOFÍA</div>
-      <h2 data-i18n="manifestoTitle">Cada gran historia<br>comienza con una idea.</h2>
-      <p data-i18n="manifestoCopy">Imaginamos, experimentamos y creamos. Ese es el espíritu detrás de cada proyecto de Businessman Animations.</p>
-      <div class="manifesto-signature">BUSINESSMAN <span>ANIMATIONS</span></div>
-    </section>
-
-    <section class="contact section" id="contacto">
-      <div class="contact-panel">
-        <div>
-          <div class="section-kicker" data-i18n="contactKicker">SIGAMOS CREANDO</div>
-          <h2 data-i18n="contactTitle">¿Tienes una idea<br>en mente?</h2>
-          <p data-i18n="contactCopy">Este es el comienzo. Pronto encontrarás aquí nuestras novedades y formas de contacto.</p>
-        </div>
-        <a class="button button-light" href="#inicio" data-i18n="backTop">Volver al inicio ↑</a>
-        <div class="contact-decoration">BA<span>✳</span></div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <a class="brand footer-brand" href="#inicio"><span class="brand-mark">B<span>A</span></span><span class="brand-name">BUSINESSMAN <small>ANIMATIONS</small></span></a>
-    <p>© <span id="year"></span> Businessman Animations. <span data-i18n="rights">Todos los derechos reservados.</span></p>
-    <a href="#inicio" class="footer-top" data-i18n="top">VOLVER ARRIBA ↑</a>
-  </footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">BA<span>✦</span></span><span>BUSINESSMAN<small>ANIMATIONS</small></span></a>
+<button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+<nav class="nav"><a class="active" href="index.html">Inicio</a><a href="mm-studio.html">MM Studio</a><a href="prusiaglad.html">Prusiaglad</a><a href="studio.html">El estudio</a><a class="nav-cta" href="contacto.html">Contacto ↗</a><button class="lang-toggle" type="button" aria-label="Cambiar idioma">EN</button></nav></header>
+<main>
+<section class="hero section-wrap"><div class="hero-copy"><div class="eyebrow"><span class="pulse"></span> ESTUDIO CREATIVO INDEPENDIENTE</div><h1>Las ideas no se quedan quietas<span class="gradient-text">. Se animan.</span></h1><p class="hero-lead">Creamos mundos, contamos historias y desarrollamos herramientas para dar vida a la imaginación.</p><div class="hero-actions"><a class="button button-primary" href="prusiaglad.html">Explorar nuestros mundos <span>↗</span></a><a class="button button-ghost" href="mm-studio.html">Conocer MM Studio</a></div><div class="hero-note"><span class="note-line"></span> CREATE. ANIMATE. INSPIRE.</div></div>
+<div class="hero-art" aria-label="Ilustración abstracta de un estudio de animación"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="art-glow"></div><div class="art-window"><div class="window-top"><i></i><i></i><i></i><span>BA / CREATIVE LAB</span></div><div class="art-stage"><div class="stage-ring"></div><div class="stage-sun"></div><div class="stage-block block-a"></div><div class="stage-block block-b"></div><div class="stage-block block-c"></div><div class="stage-character"><b></b><i></i><span></span></div><div class="stage-caption">IMAGINATION<br><strong>IN MOTION</strong></div></div><div class="window-bottom"><span>SCENE_001</span><span>● RENDERING</span></div></div><div class="floating-tag tag-top">✦ ORIGINAL IDEAS</div><div class="floating-tag tag-bottom">● MADE TO CREATE</div></div></section>
+<section class="ticker"><div>ANIMATION <b>✦</b> STORYTELLING <b>✦</b> CREATIVE TOOLS <b>✦</b> ORIGINAL WORLDS <b>✦</b> ANIMATION <b>✦</b> STORYTELLING <b>✦</b></div></section>
+<section class="section-wrap intro section-pad"><div class="section-kicker">01 / QUÉ HACEMOS</div><div class="intro-grid"><h2>Un estudio.<br><span class="muted">Muchas posibilidades.</span></h2><p>Businessman Animations es un espacio creativo dedicado a construir experiencias animadas. Desde herramientas para creadores hasta historias con personajes y universos propios.</p></div></section>
+<section class="section-wrap projects section-pad"><div class="section-heading"><div><div class="section-kicker">02 / NUESTROS PROYECTOS</div><h2>Conoce nuestro universo</h2></div><span class="heading-index">BA — 2026</span></div>
+<div class="project-grid"><a class="project-card studio-card" href="mm-studio.html"><div class="card-visual mm-visual"><div class="mm-window"><div class="mini-top">MM STUDIO <span>● ● ●</span></div><div class="mini-preview"><div class="mini-person"></div><div class="mini-timeline"><i></i><i></i><i></i><i></i></div></div></div><span class="visual-label">CREATIVE SOFTWARE</span></div><div class="project-info"><div><span class="project-type">HERRAMIENTA CREATIVA</span><h3>MM Studio</h3><p>Un espacio para crear, editar y dar vida a episodios animados.</p></div><span class="round-arrow">↗</span></div></a>
+<a class="project-card prusia-card" href="prusiaglad.html"><div class="card-visual prusia-visual"><div class="prusia-sky"></div><div class="prusia-hill hill-one"></div><div class="prusia-hill hill-two"></div><div class="stick-figure"><i></i><b></b><span></span></div><div class="prusia-title">PRUSIA<span>GLAD</span></div><span class="visual-label">AN ORIGINAL ANIMATED WORLD</span></div><div class="project-info"><div><span class="project-type">SERIE ANIMADA</span><h3>Prusiaglad</h3><p>Personajes, sátira y situaciones absurdas en un mundo propio.</p></div><span class="round-arrow">↗</span></div></a></div></section>
+<section class="manifesto section-pad"><div class="section-wrap manifesto-inner"><div class="section-kicker">03 / NUESTRA FILOSOFÍA</div><p>La imaginación es el punto de partida.<br><span class="gradient-text">Crear es darle movimiento.</span></p><div class="manifesto-bottom"><span>CREATE. ANIMATE. INSPIRE.</span><span>BUSINESSMAN ANIMATIONS © 2026</span></div></div></section>
+<section class="section-wrap final-cta section-pad"><div><div class="section-kicker">04 / SIGUIENTE ESCENA</div><h2>¿Tienes una idea<br><span class="gradient-text">en movimiento?</span></h2></div><a class="button button-primary" href="contacto.html">Hablemos <span>↗</span></a></section>
+</main><footer class="footer"><a class="brand" href="index.html"><span class="brand-mark">BA<span>✦</span></span><span>BUSINESSMAN<small>ANIMATIONS</small></span></a><span>© <span data-year></span> Businessman Animations</span><div><a href="mm-studio.html">MM Studio</a><a href="prusiaglad.html">Prusiaglad</a><a href="contacto.html">Contacto</a></div></footer>
+</body></html>

@@ -1,20 +1,14 @@
-BUSINESSMAN ANIMATIONS - SITIO WEB INICIAL
+BUSINESSMAN ANIMATIONS - SITIO WEB
 
-CÓMO ABRIR
-1. Extrae el archivo ZIP.
-2. Abre la carpeta businessman-animations-website.
-3. Haz doble clic en index.html.
-4. Se abrirá en tu navegador.
-
-ARCHIVOS
-- index.html: estructura y contenido.
-- styles.css: diseño y adaptación a móviles.
-- script.js: selector español/inglés y menú móvil.
-- assets/: carpeta para imágenes y recursos futuros.
-
-NOTAS
-- Esta es una primera versión estática que funciona localmente.
-- No necesita instalar programas ni ejecutar un servidor para verla.
-- Google Fonts se usa como mejora visual; si no hay Internet, se usarán fuentes alternativas.
-- Los botones de contacto son provisionales porque todavía no se ha definido un correo oficial.
-- El dominio businessmananimations.com todavía debe comprobarse y registrarse con ayuda de un adulto responsable.
+1. Esta carpeta contiene el sitio web estático.
+2. Para probarlo localmente, abre index.html en tu navegador.
+3. Archivos principales:
+   - index.html: página de inicio
+   - mm-studio.html: página de MM Studio
+   - prusiaglad.html: página de Prusiaglad
+   - studio.html: información del estudio
+   - contacto.html: página de contacto
+   - styles.css y script.js: estilos y funciones
+4. Para actualizar GitHub Pages, sube el CONTENIDO de esta carpeta a la raíz del repositorio, reemplazando los archivos anteriores.
+5. No se ha configurado correo, formulario real, redes sociales ni descarga de MM Studio. No se inventan enlaces ni datos de contacto.
+6. La tipografía externa puede no cargar sin internet; el sitio mantiene fuentes alternativas.
